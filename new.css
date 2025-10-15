@@ -1,0 +1,348 @@
+/* Styles for normal nav links */
+.nav-links {
+    background-color: navy;
+  }
+  
+  .nav-links ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .nav-links li {
+    display: inline;
+  }
+  
+  .nav-links a {
+    display: inline-block;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+  }
+  /* Hover effect */
+  .nav-links a:hover {
+    background-color: rgb(127, 127, 126) ;
+  }
+/* Navigation buttons */
+.nav-buttons{
+    background-color: white;
+}
+.nav-buttons ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-buttons li {
+    display: inline;
+}
+
+.nav-buttons li a {
+    display: inline-block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    margin: 0 10px;
+    border: 1px solid orange; /* Add border to buttons */
+    border-radius: 5px; /* Add border radius to buttons */
+}
+
+.nav-buttons li a:hover {
+    background-color: Gray /* Yellow background on hover */
+    color: black;
+}
+
+  
+  .nav-buttons ul {
+    list-style-type: none;
+    padding: 10;
+    margin: 10;
+    
+  }
+  
+  .nav-buttons li {
+    display: inline;
+    
+  }
+  
+  .nav-buttons a {
+    display: inline-block;
+    padding: 10px 40px;
+    color: white;
+    text-decoration: none;
+    
+    background-color: orange;
+  }
+  
+  /* Hover effect */
+  .nav-buttons a:hover {
+    background-color: #555;
+  }
+/* Section Styles */
+
+section {
+    background-color: rgb(161, 161, 34);
+    padding-bottom: 15px;
+ }
+ 
+ section h1 {
+    font-size: 2.5em;
+    color: rgb(111, 111, 111);
+    text-shadow: white -2px 0px 1px,  white -5px 0px 30px;
+    padding: 20px 15px 10px 0px;
+    text-align: center;
+ }
+ 
+ section img {
+    width: 25%;
+    float: center;
+    display: block;
+    margin: 20px 20px 10px 15px;
+    border: 2px solid black; /* Add border */
+ }
+ 
+ 
+ section p {
+    margin-bottom: 0px;
+ }
+ 
+ section a {
+    color: rgb(58, 58, 28);
+ }
+ 
+ section::after {
+    content: "";
+    display: table;
+    clear: both;
+ }
+ 
+ /* Article Styles */
+ 
+ article {
+    -webkit-flex: 2 1 400px;
+    flex: 2 1 400px;
+ }
+    
+ /* Aside  Styles */
+ 
+ aside {
+    background-color: rgb(233, 233, 148);
+    color: rgb(96, 96, 28);   
+    -webkit-flex: 1 2 200px;
+    flex: 1 2 200px;   
+ }
+ 
+ aside h1 {
+    font-size: 1.6em;
+    font-weight: bold;
+    letter-spacing: 0.1em;
+    line-height: 1em;
+    text-align: center;
+    margin: 20px 0px 5px;
+ }
+ 
+ aside h2 {
+    text-align: center;
+    font-size: 1.2em;
+    margin-bottom: 15px;
+ }
+ 
+ aside a {
+    color: rgb(234, 44, 234);
+ }
+ 
+ /* Description List Styles */
+ 
+ dl {
+    text-align: center;
+    padding: 0px 15px;
+ }
+ 
+ dt {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-top: 20px;
+    border-top: 1px solid rgb(78, 78, 28);
+    padding-top: 5px;
+ }
+ 
+ dd {
+    margin: 10px 0px;
+ }
+ 
+ dd p {
+    margin: 0px 0px 5px 10px;
+ }
+ 
+ /* Footer */
+ footer {
+    background-color: orange;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    font-family: Arial, sans-serif;
+    width: 100%; /* Make the footer stretch across the entire width */
+    margin: 0; /* Remove any default margin */
+    
+    bottom: 0;
+    left: 0;
+    right: 0;
+ }
+ 
+ .footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+ }
+ 
+ .footer-section {
+    margin: 0 20px;
+ }
+ 
+ .footer-section h1 {
+    margin-bottom: 10px;
+    color: #666; /* Gray color for headings */
+    font-size: 18px; /* Adjust as needed */
+    text-align: left;
+ }
+ 
+ 
+ .footer-section ul {
+    list-style-type: none;
+    text-align: left;
+    padding: 0;
+ }
+ 
+ .footer-section ul li {
+    margin-bottom: 5px;
+    text-align: left;
+ }
+ 
+ .footer-section ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px; /* Adjust as needed */
+    text-align: left;
+ }
+ 
+ 
+ .footer-section ul li a:hover {
+    text-decoration: underline;
+ }
+ 
+ 
+ 
+ 
+ 
+ 
+ /* Bottom Navigation List Styles */
+ 
+ nav#bottom {
+    background-color: rgb(77, 77, 28);
+    color: rgb(211, 211, 211);
+    padding: 15px;
+ }
+ 
+ nav#bottom ul li {
+    font-size: 1em;
+    line-height: 1.8em;
+ }
+ 
+ nav#bottom ul a {
+    color: white;
+ }
+ 
+ 
+ /* Bottom Navigation Styles */
+ 
+ nav#bottom {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-flow: row nowrap;
+    flex-flow: row nowrap;
+    -webkit-justify-content: center;
+    justify-content: center;
+ }
+ 
+ nav#bottom ul {
+    flex: 0 1 150px;
+ }
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   
+  
+  
+
+  
+  
+  
+   
+ 
+/* Footer */
+footer {
+    background-color: orange;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+.footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.footer-section {
+    margin: 0 20px;
+}
+
+.footer-section h1 {
+    margin-bottom: 10px;
+}
+
+.footer-section ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 5px;
+}
+
+.footer-section ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-section ul li a:hover {
+    text-decoration: underline;
+}
+
